@@ -20,6 +20,15 @@ The language is designed to work in many contexts:
 <a id="diffs"></a>
 ## Differences from GQL
 
+The main difference between GQL and NQL is that GQL was a combined library that used its own made-up JSON format as a middle ground between the GQL string format and converting to knex.
+
+NQL-Lang is _just_ the NQL language parser, which converts to MongoDB's Query JSON format. 
+
+### Syntax Differences
+
+1. NQL supports single-char literals
+2. NQL does NOT support colons at the start of literals
+
 
 <a id="examples"></a>
 ## Examples
