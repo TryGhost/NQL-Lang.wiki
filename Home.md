@@ -121,14 +121,14 @@ Can be one of the following
 -   a *_number *_(integer)
 -   a **literal** 
     -   Any character string which follows these rules:
-    -   Cannot start with `-` but may contain it
+    -   Cannot start with `-` or `:` but may contain them
     -   Cannot contain any of these symbols: `'"+,()><=[]` unless they are escaped
     -   Cannot contain whitespace
 -   a **string** surrounded by single quotes
     -   Any character except a single or double quote surrounded by single quotes
     -   Single or Double quote *_MUST *_be escaped*
     -   Can contain whitespace
-    -   A string can contain a date any format that can be understood by `new Date()`
+    -   A string can contain a date in the format 'YYYY-MM-DD HH:mm:ss'
 
 Special characters:
 -   `:` - **filter expression** separator
@@ -160,4 +160,4 @@ This allows for whitespace to be used to improve readability if necessary, as an
 <a id="examples"></a>
 ## Examples
 
-Here is a separate [Gist](https://gist.github.com/ErisDS/f516a859355d515aa6ad) outlining some example queries in HTTP, method call & get helper form: https://gist.github.com/ErisDS/f516a859355d515aa6ad, feel free to suggest more example use cases in the comments.
+Here is a separate [Gist](https://gist.github.com/ErisDS/f516a859355d515aa6ad) outlining some example queries in HTTP, method call & get helper form: https://gist.github.com/ErisDS/f516a859355d515aa6ad.
