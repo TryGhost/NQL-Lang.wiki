@@ -17,13 +17,11 @@ The language is designed to work in many contexts:
   - Method Call (ES5/ES6)
   - Handlebars helper
 
-By converting to MongoDB query objects, it is possible to support a very powerful array of queries/filters whilst only needing minimal implementation.
-
 
 <a id="proposal"></a>
 ## Proposal
 
-Adding advanced filtering to JSONAPI via a top-level `filter` parameter which accepts a string representation of an MongoDB query object, highly optimised for the kinds of queries which we expect will be common to Ghost, but flexible enough to grow outside of anticipated use cases.
+Adding advanced filtering to JSONAPI via a top-level `filter` parameter which accepts a string representation of an MongoDB query object, highly optimised for the kinds of queries which are common to Ghost, but flexible enough to grow outside of anticipated use cases.
 
 ### Top-Level Filter Parameter
 
